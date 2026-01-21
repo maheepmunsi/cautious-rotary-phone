@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Multiplication Example</title>
+</head>
+
+<body>
+    <h1>Multiplication Example in JavaScript</h1>
+
+    <p id="product_value"></p>
+
+    <script>
+
+        var numbers = [28, 6, 12, 18, 24];
+
+        function myfunction(num) {
+            return num * 10;
+        }
+
+
+
+
+
+        var newarray = numbers.map(myfunction);
+        document.getElementById("product_value").innerHTML = "Multiplied Values: " + newarray.join(", ");
+    </script>
+
+</body>
+
+</html>
